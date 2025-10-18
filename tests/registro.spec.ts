@@ -22,7 +22,7 @@ test('TC-3: Registro de estudiante (Sign up)', async ({ page }) => {
   const email = `estudiante${Date.now()}@automation.com`;
   await paginaHome.navegarAHome();
   await paginaHome.navegarARegistro();
-  await paginaRegistro.registrarEstudiante('Juan', 'Pérez', email, 'Password123');
+  await paginaRegistro.registrarEstudiante('Mariajose', 'Lopez', email, 'Password123');
   // Verificar que el registro fue exitoso
   // Verificar que el request a /api/students/register de tipo post devuelva un 201 antes de continuar
   await helpers.esperarPorRespuestaAPI('/api/students/register', 'POST', 201)
